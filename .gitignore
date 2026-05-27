@@ -1,0 +1,21 @@
+# Virtual environment - never upload this (it's huge)
+venv/
+
+# Your secret API key - NEVER upload this
+.env
+
+# ChromaDB data - too large
+chroma_db/
+
+# Python cache files - not needed
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# VS Code settings
+.vscode/
+
+# Windows junk
+Thumbs.db
+desktop.ini
